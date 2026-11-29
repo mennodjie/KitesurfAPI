@@ -2443,3 +2443,9 @@
 {"timestamp": "2026-11-29T18:00:00", "spot_id": "ijmuiden", "forecast_wind_kn": 5.5, "observed_wind_kn": 11.3, "forecast_dir_deg": 201.5, "observed_dir_deg": 185}
 {"timestamp": "2026-11-29T18:00:00", "spot_id": "wijk-aan-zee", "forecast_wind_kn": 6.5, "observed_wind_kn": 11.3, "forecast_dir_deg": 203.0, "observed_dir_deg": 185}
 {"timestamp": "2026-11-29T18:00:00", "spot_id": "zandvoort", "forecast_wind_kn": 6.3, "observed_wind_kn": 11.3, "forecast_dir_deg": 206.0, "observed_dir_deg": 185}
+{"timestamp": "2026-11-30T00:00:00", "spot_id": "muiderberg", "forecast_wind_kn": 6.5, "observed_wind_kn": 6.6, "forecast_dir_deg": 201.0, "observed_dir_deg": 153}
+{"timestamp": "2026-11-30T00:00:00", "spot_id": "strand-horst", "forecast_wind_kn": 6.6, "observed_wind_kn": 6.8, "forecast_dir_deg": 199.0, "observed_dir_deg": 187}
+{"timestamp": "2026-11-30T00:00:00", "spot_id": "schellinkhout", "forecast_wind_kn": 8.5, "observed_wind_kn": 11.9, "forecast_dir_deg": 203.5, "observed_dir_deg": 197}
+{"timestamp": "2026-11-30T00:00:00", "spot_id": "ijmuiden", "forecast_wind_kn": 6.2, "observed_wind_kn": 10.7, "forecast_dir_deg": 196.0, "observed_dir_deg": 168}
+{"timestamp": "2026-11-30T00:00:00", "spot_id": "wijk-aan-zee", "forecast_wind_kn": 7.5, "observed_wind_kn": 10.7, "forecast_dir_deg": 198.5, "observed_dir_deg": 168}
+{"timestamp": "2026-11-30T00:00:00", "spot_id": "zandvoort", "forecast_wind_kn": 7.1, "observed_wind_kn": 10.7, "forecast_dir_deg": 194.5, "observed_dir_deg": 168}
