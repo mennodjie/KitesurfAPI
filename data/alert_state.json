@@ -1,21 +1,13 @@
 {
   "notified": [
-    "ijmuiden|2026-12-10T11:00:00",
-    "ijmuiden|2026-12-10T12:00:00",
-    "ijmuiden|2026-12-10T13:00:00",
-    "ijmuiden|2026-12-10T16:00:00",
     "ijmuiden|2026-12-11T07:00:00",
+    "ijmuiden|2026-12-11T08:00:00",
     "ijmuiden|2026-12-11T12:00:00",
-    "muiderberg|2026-12-10T17:00:00",
-    "schellinkhout|2026-12-10T11:00:00",
-    "strand-horst|2026-12-10T11:00:00",
-    "strand-horst|2026-12-10T12:00:00",
-    "wijk-aan-zee|2026-12-10T11:00:00",
-    "wijk-aan-zee|2026-12-10T13:00:00",
-    "zandvoort|2026-12-10T11:00:00",
-    "zandvoort|2026-12-10T12:00:00",
-    "zandvoort|2026-12-10T13:00:00",
+    "ijmuiden|2026-12-13T07:00:00",
+    "strand-horst|2026-12-13T13:00:00",
+    "wijk-aan-zee|2026-12-13T07:00:00",
     "zandvoort|2026-12-11T07:00:00",
-    "zandvoort|2026-12-11T10:00:00"
+    "zandvoort|2026-12-11T10:00:00",
+    "zandvoort|2026-12-13T11:00:00"
   ]
 }
