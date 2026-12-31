@@ -1,13 +1,7 @@
 {
   "notified": [
-    "ijmuiden|2026-12-31T18:00:00",
-    "ijmuiden|2026-12-31T19:00:00",
-    "schellinkhout|2026-12-31T19:00:00",
     "schellinkhout|2027-01-01T07:00:00",
     "schellinkhout|2027-01-01T09:00:00",
-    "schellinkhout|2027-01-01T10:00:00",
-    "wijk-aan-zee|2026-12-31T17:00:00",
-    "zandvoort|2026-12-31T17:00:00",
-    "zandvoort|2026-12-31T19:00:00"
+    "schellinkhout|2027-01-01T10:00:00"
   ]
 }
